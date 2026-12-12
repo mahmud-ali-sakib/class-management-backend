@@ -85,7 +85,6 @@ router.get("/", async (req, res) => {
   }
 });
 
-// Create a class
 router.post("/", async (req, res) => {
   try {
     const {
